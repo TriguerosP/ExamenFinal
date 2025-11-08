@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "18759169177",
+    "project_id": "examenfinal-8e988",
+    "storage_bucket": "examenfinal-8e988.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:18759169177:android:10ff7f0d629138358ab408",
+        "android_client_info": {
+          "package_name": "com.tuempresa.examenfinal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBe0VKIvgg2EHsX7elhVKnCn2RUOpMt0W0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
